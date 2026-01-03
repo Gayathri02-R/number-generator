@@ -1,10 +1,9 @@
-import './App.css';
-import Counter from './Counter';
+import Counter from './counter';
 
 function App() {
   return (
     <div>
-       <Counter/>
+     <Counter/>
     </div>
   );
 }
